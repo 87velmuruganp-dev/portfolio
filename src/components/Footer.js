@@ -13,12 +13,14 @@ const Footer = () => {
             <span className="logo-highlight">V</span>
             <span className="logo-text">elMurugan</span>
           </div>
+
           <div className="footer-social">
-            <a href="#" className="social-link" aria-label="LinkedIn">🔗</a>
-            <a href="#" className="social-link" aria-label="Dribbble">🎯</a>
-            <a href="#" className="social-link" aria-label="Behance">🎨</a>
-            <a href="#" className="social-link" aria-label="Twitter">🐦</a>
+            <button type="button" className="social-link" aria-label="LinkedIn">🔗</button>
+            <button type="button" className="social-link" aria-label="Dribbble">🎯</button>
+            <button type="button" className="social-link" aria-label="Behance">🎨</button>
+            <button type="button" className="social-link" aria-label="Twitter">🐦</button>
           </div>
+
           <p className="footer-copy">
             &copy; {currentYear} P. VelMurugan. All Rights Reserved.
           </p>
