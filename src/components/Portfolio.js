@@ -5,7 +5,6 @@ import christmas1 from "../images/christmas/christmas-1.jpeg";
 import christmas2 from "../images/christmas/christmas-2.jpeg";
 import christmas3 from "../images/christmas/christmas-3.jpeg";
 
-import diwali1 from "../images/diwali/diwali-1.jpeg";
 
 import flight1 from "../images/flight-ads/flight-1.jpeg";
 import flight2 from "../images/flight-ads/flight-2.jpeg";
