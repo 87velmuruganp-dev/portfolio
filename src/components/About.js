@@ -8,10 +8,10 @@ const About = () => {
         <h2 className="section-title">About Me</h2>
         <div className="about-content">
           <div className="about-text">
-            <h3>Creative Graphic Designer with 8+ Years Experience</h3>
+            <h3>Creative Graphic Designer with 12+ Years Experience</h3>
             <p>
               I am P. VelMurugan, a passionate Graphic Designer based in Madurai, India.
-              With over 8 years of professional experience, I have worked with diverse
+              With over 12+ years of professional experience, I have worked with diverse
               companies across various industries, creating visually compelling designs
               that drive results.
             </p>

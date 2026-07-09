@@ -3,6 +3,13 @@ import './Experience.js';
 
 const Experience = () => {
   const experiences = [
+      {
+      year: '2023 - 2026',
+      position: 'Graphic Designer',
+      company: 'Pukal Technologies',
+      location: 'Madurai',
+      description: 'Product Design and UI/UX design for web and mobile applications, creating visually appealing interfaces and user experiences.',
+    },
     {
       year: '2022 - 2023',
       position: 'Graphic Designer',

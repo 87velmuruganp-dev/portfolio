@@ -1,6 +1,6 @@
 import React from 'react';
 import './Hero.css';
-
+import vel from "../images/vel.jpeg";
 const Hero = () => {
   return (
     <section id="home" className="hero">
@@ -23,15 +23,19 @@ const Hero = () => {
           </div>
           <div className="hero-stats">
             <div className="stat-item">
-              <span className="stat-number">8+</span>
+              <span className="stat-number">12+</span>
               <span className="stat-label">Years Experience</span>
             </div>
             <div className="stat-item">
-              <span className="stat-number">50+</span>
+              <span className="stat-number">10+</span>
               <span className="stat-label">Projects Completed</span>
             </div>
+             <div className="stat-item">
+              <span className="stat-number">100+</span>
+              <span className="stat-label">Designes Completed</span>
+            </div>
             <div className="stat-item">
-              <span className="stat-number">30+</span>
+              <span className="stat-number">10+</span>
               <span className="stat-label">Happy Clients</span>
             </div>
           </div>
@@ -39,11 +43,13 @@ const Hero = () => {
         <div className="hero-image">
           <div className="hero-image-wrapper">
             <div className="hero-image-placeholder">
-              <span>PV</span>
-            </div>
+  <img src={vel} alt="Profile" className="hero-profile-img" />
+</div>
           </div>
         </div>
+          
       </div>
+
       <div className="scroll-indicator">
         <span>Scroll</span>
         <div className="scroll-line"></div>

@@ -7,8 +7,7 @@ const Skills = () => {
     { name: 'Adobe Illustrator', level: 85, icon: '✏️' },
     { name: 'CorelDraw', level: 80, icon: '🖌️' },
     { name: 'Figma', level: 75, icon: '🖥️' },
-    { name: 'Shineline 3D', level: 70, icon: '📐' },
-    { name: 'Web Design', level: 75, icon: '🌐' },
+    { name: 'Web Design', level: 75, icon: '🌐' }
   ];
 
   return (
