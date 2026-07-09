@@ -1,13 +1,31 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.c73ebef2.css",
-    "main.js": "/portfolio/static/js/main.b640293e.js",
+    "main.css": "/portfolio/static/css/main.3c5cdbdf.css",
+    "main.js": "/portfolio/static/js/main.a94ca041.js",
+    "static/media/flight-3.jpeg": "/portfolio/static/media/flight-3.edb92bf77ec8cd4611c9.jpeg",
+    "static/media/flight-2.jpeg": "/portfolio/static/media/flight-2.faf6cd4841d436af691b.jpeg",
+    "static/media/christmas-1.jpeg": "/portfolio/static/media/christmas-1.4652f1c25131717bb81e.jpeg",
+    "static/media/flight-1.jpeg": "/portfolio/static/media/flight-1.bec4f211beea535d5676.jpeg",
+    "static/media/vel.jpeg": "/portfolio/static/media/vel.1a1568af8f1d19226c64.jpeg",
+    "static/media/flight-4.jpeg": "/portfolio/static/media/flight-4.d777715729fb7c57099e.jpeg",
+    "static/media/newyear2.jpeg": "/portfolio/static/media/newyear2.5f0dff79fe7b43cf1d6b.jpeg",
+    "static/media/christmas-2.jpeg": "/portfolio/static/media/christmas-2.bd3fc6785a42b913edb7.jpeg",
+    "static/media/christmas-3.jpeg": "/portfolio/static/media/christmas-3.019283bbf4772171ff43.jpeg",
+    "static/media/crypto2.jpeg": "/portfolio/static/media/crypto2.012ecdf2e3220240b52b.jpeg",
+    "static/media/newyear4.jpeg": "/portfolio/static/media/newyear4.3e4347b7a2fce39bc330.jpeg",
+    "static/media/crypto5.jpeg": "/portfolio/static/media/crypto5.74b7d158d20df3df275f.jpeg",
+    "static/media/newyear1.jpeg": "/portfolio/static/media/newyear1.bc50c8a72ebc39d37559.jpeg",
+    "static/media/crypto4.jpeg": "/portfolio/static/media/crypto4.ab78639b6f0624ee167c.jpeg",
+    "static/media/newyear5.jpeg": "/portfolio/static/media/newyear5.590a6aacc53b1c862983.jpeg",
+    "static/media/crypto1.jpeg": "/portfolio/static/media/crypto1.40932ef2009c9eda5613.jpeg",
+    "static/media/newyear3.jpeg": "/portfolio/static/media/newyear3.9d88f27151ab90d7e967.jpeg",
+    "static/media/crypto3.jpeg": "/portfolio/static/media/crypto3.db3f7f54001bb209216b.jpeg",
     "index.html": "/portfolio/index.html",
-    "main.c73ebef2.css.map": "/portfolio/static/css/main.c73ebef2.css.map",
-    "main.b640293e.js.map": "/portfolio/static/js/main.b640293e.js.map"
+    "main.3c5cdbdf.css.map": "/portfolio/static/css/main.3c5cdbdf.css.map",
+    "main.a94ca041.js.map": "/portfolio/static/js/main.a94ca041.js.map"
   },
   "entrypoints": [
-    "static/css/main.c73ebef2.css",
-    "static/js/main.b640293e.js"
+    "static/css/main.3c5cdbdf.css",
+    "static/js/main.a94ca041.js"
   ]
 }
